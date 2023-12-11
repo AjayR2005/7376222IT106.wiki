@@ -44,7 +44,37 @@ DAY 2
 ![WhatsApp Image 2023-12-11 at 11 59 52_08ae9f21](https://github.com/AjayR2005/7376222IT106/assets/143381383/732f8d20-87bc-4b42-b2bd-abe14a52748a)
 4)create a collection using above command
 5)postman account creation
-6)mkdir node
+6)$ mkdir nodejs-express-mongodb
+7)$ cd nodejs-express-mongodb
+8)npm init
+9)npm install express mongoose cors --save
+10)
+![WhatsApp Image 2023-12-11 at 13 49 09_4a1a1858](https://github.com/AjayR2005/7376222IT106/assets/143381383/2b9d18b8-3ff3-4bad-b655-fb3cc085d76e)
+11)node server.js
+![WhatsApp Image 2023-12-11 at 13 49 09_db1707b6](https://github.com/AjayR2005/7376222IT106/assets/143381383/e5569b49-7c57-42af-b911-2d82f0611282)
+12)mkdir app
+13)mkdir config
+14)db.config.js
+![WhatsApp Image 2023-12-11 at 14 53 15_bd75ec94](https://github.com/AjayR2005/7376222IT106/assets/143381383/2fe81bd1-d84b-4244-bce0-b3bcf55af9fe)
+
+
+15) mkdir controllers
+create file (tutorial.controller.js
+![WhatsApp Image 2023-12-11 at 14 53 16_4a2994d2](https://github.com/AjayR2005/7376222IT106/assets/143381383/82f3a6cd-4eef-4432-83c5-a6a45622d9a8)
+16)mkdri models
+17)file index.js
+![WhatsApp Image 2023-12-11 at 14 53 16_c362f6d8](https://github.com/AjayR2005/7376222IT106/assets/143381383/13310b95-256c-4817-b143-4b91ee8a114a)
+
+18)tutorial.model.js
+![WhatsApp Image 2023-12-11 at 14 53 16_f58f9922](https://github.com/AjayR2005/7376222IT106/assets/143381383/874600b2-6565-45f1-bfab-c7a4333cce4a)
+19)mkdir routes
+20)file turorial.routes.js
+21)
+![WhatsApp Image 2023-12-11 at 14 53 16_c0506f13](https://github.com/AjayR2005/7376222IT106/assets/143381383/a385bd3d-e3d2-4547-9bc1-2c20d5e802eb)
+
+
+
+
 
 
 
