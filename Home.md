@@ -74,7 +74,8 @@ create file (tutorial.controller.js
 22)node server.js  // the output of backend server
 ![WhatsApp Image 2023-12-11 at 15 10 30_65ab7397](https://github.com/AjayR2005/7376222IT106/assets/143381383/56e077b1-902f-4001-8d5f-e79711b436e2)
 23) download post man
-![WhatsApp Image 2023-12-11 at 15 41 48_ca7365e1](https://github.com/AjayR2005/7376222IT106/assets/143381383/f70f0fe8-ad0e-4058-bbaa-eb95df72edd6)
+![WhatsApp Image 2023-12-11 at 16 11 31_30d23bc6](https://github.com/AjayR2005/7376222IT106/assets/143381383/075fe989-6806-4920-964a-177a42ee850f)
+
 
 24)creat a account and connect with mangodo 
 ![WhatsApp Image 2023-12-11 at 15 41 48_ca7365e1](https://github.com/AjayR2005/7376222IT106/assets/143381383/a051862d-7e23-4add-b0eb-9f6ffc31fc3f)
