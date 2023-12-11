@@ -75,6 +75,8 @@ create file (tutorial.controller.js
 ![WhatsApp Image 2023-12-11 at 15 10 30_65ab7397](https://github.com/AjayR2005/7376222IT106/assets/143381383/56e077b1-902f-4001-8d5f-e79711b436e2)
 23) download post man
 ![WhatsApp Image 2023-12-11 at 16 11 31_30d23bc6](https://github.com/AjayR2005/7376222IT106/assets/143381383/075fe989-6806-4920-964a-177a42ee850f)
+![WhatsApp Image 2023-12-11 at 16 11 31_42703d4b](https://github.com/AjayR2005/7376222IT106/assets/143381383/48e24ef3-f7e5-4055-ba2b-51ab828218f0)
+
 
 
 24)creat a account and connect with mangodo 
