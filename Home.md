@@ -71,6 +71,9 @@ create file (tutorial.controller.js
 20)file turorial.routes.js
 21)
 ![WhatsApp Image 2023-12-11 at 14 53 16_c0506f13](https://github.com/AjayR2005/7376222IT106/assets/143381383/a385bd3d-e3d2-4547-9bc1-2c20d5e802eb)
+22)node server.js  // the output of backend server
+![WhatsApp Image 2023-12-11 at 14 53 16_c0506f13](https://github.com/AjayR2005/7376222IT106/assets/143381383/c7715650-dfe9-4728-923f-d450f866caf2)
+
 
 
 
